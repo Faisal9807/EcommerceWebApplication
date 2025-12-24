@@ -1,0 +1,18 @@
+# Java / Spring Boot
+target/
+*.log
+
+# Maven / Gradle
+.mvn/
+.gradle/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+
+# Docker
+*.env
