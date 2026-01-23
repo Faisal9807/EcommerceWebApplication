@@ -1,7 +1,9 @@
 package com.web.inventory_service.service;
 
-import org.springframework.stereotype.Service;
+import com.web.inventory_service.dto.InventoryResponse;
+
+import java.util.List;
 
 public interface InventoryService {
-    boolean isInStock(String skuCode);
+    List<InventoryResponse> isInStock(List<String> skuCode);
 }

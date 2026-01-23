@@ -16,3 +16,6 @@ target/
 
 # Docker
 *.env
+# Docker volumes (DO NOT COMMIT)
+postgres-order/
+postgres-inventory/
